@@ -1,0 +1,278 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.ClaudeTokenCounter-arm64-apple-macosx-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/sources",
+      "importPath" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/RateLimitClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/UsageMonitor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "ClaudeTokenCounter",
+      "moduleOutputPath" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/Modules/ClaudeTokenCounter.swiftmodule",
+      "objects" : [
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/App.swift.o",
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/ContentView.swift.o",
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/RateLimitClient.swift.o",
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/UsageMonitor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx26.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "8",
+        "-serialize-diagnostics",
+        "-O",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "ClaudeTokenCounter_main",
+        "-swift-version",
+        "6",
+        "-parse-as-library",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "claudetokencounter"
+      ],
+      "outputFileMapPath" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/RateLimitClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/UsageMonitor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/Modules/ClaudeTokenCounter.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/App.swift",
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/ContentView.swift",
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/RateLimitClient.swift",
+        "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/UsageMonitor.swift"
+      ],
+      "tempsPath" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "ClaudeTokenCounter" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "ClaudeTokenCounter",
+      "-package-name",
+      "claudetokencounter",
+      "-c",
+      "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/App.swift",
+      "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/ContentView.swift",
+      "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/RateLimitClient.swift",
+      "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/UsageMonitor.swift",
+      "-I",
+      "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx26.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "8",
+      "-serialize-diagnostics",
+      "-O",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "ClaudeTokenCounter_main",
+      "-swift-version",
+      "6",
+      "-parse-as-library",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "claudetokencounter",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "ClaudeTokenCounter" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/RateLimitClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/UsageMonitor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/sources"
+    },
+    "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/RateLimitClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.build/UsageMonitor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/ClaudeTokenCounter.product/Objects.LinkFileList"
+    },
+    "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

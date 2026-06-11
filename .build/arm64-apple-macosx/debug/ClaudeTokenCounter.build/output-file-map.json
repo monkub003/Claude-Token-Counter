@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/primary.swiftdeps"
+  },
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/App.swift": {
+    "dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.d",
+    "object": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.swift.o",
+    "swiftmodule": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App~partial.swiftmodule",
+    "swift-dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.swiftdeps",
+    "diagnostics": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.dia"
+  },
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/ContentView.swift": {
+    "dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.d",
+    "object": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.swift.o",
+    "swiftmodule": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.dia"
+  },
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/RateLimitClient.swift": {
+    "dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.d",
+    "object": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.swift.o",
+    "swiftmodule": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.swiftdeps",
+    "diagnostics": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.dia"
+  },
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/UsageMonitor.swift": {
+    "dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.d",
+    "object": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.swift.o",
+    "swiftmodule": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.swiftdeps",
+    "diagnostics": "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.dia"
+  }
+}

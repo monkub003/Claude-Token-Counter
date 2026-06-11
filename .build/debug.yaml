@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "ClaudeTokenCounter-arm64-apple-macosx-debug.exe": ["<ClaudeTokenCounter-arm64-apple-macosx-debug.exe>"]
+  "ClaudeTokenCounter-arm64-apple-macosx-debug.module": ["<ClaudeTokenCounter-arm64-apple-macosx-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<ClaudeTokenCounter-arm64-apple-macosx-debug.exe>","<ClaudeTokenCounter-arm64-apple-macosx-debug.module>"]
+  "test": ["<ClaudeTokenCounter-arm64-apple-macosx-debug.exe>","<ClaudeTokenCounter-arm64-apple-macosx-debug.module>"]
+default: "main"
+nodes:
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter":
+    is-mutated: true
+commands:
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter-entitlement.plist"]
+    description: "Write auxiliary file /Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter-entitlement.plist"
+
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/App.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/ContentView.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/RateLimitClient.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/UsageMonitor.swift"]
+    outputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/sources"]
+    description: "Write auxiliary file /Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/sources"
+
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.swift.o"]
+    outputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.product/Objects.LinkFileList"
+
+  "/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<ClaudeTokenCounter-arm64-apple-macosx-debug.exe>":
+    tool: phony
+    inputs: ["<ClaudeTokenCounter-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    outputs: ["<ClaudeTokenCounter-arm64-apple-macosx-debug.exe>"]
+
+  "<ClaudeTokenCounter-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/Modules/ClaudeTokenCounter.swiftmodule"]
+    outputs: ["<ClaudeTokenCounter-arm64-apple-macosx-debug.module>"]
+
+  "C.ClaudeTokenCounter-arm64-apple-macosx-debug.exe":
+    tool: shell
+    inputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.product/Objects.LinkFileList"]
+    outputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/ClaudeTokenCounter"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug","-o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter","-module-name","ClaudeTokenCounter","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_ClaudeTokenCounter_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.product/Objects.LinkFileList","-target","arm64-apple-macosx26.0","-Xlinker","-add_ast_path","-Xlinker","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/Modules/ClaudeTokenCounter.swiftmodule","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g"]
+
+  "C.ClaudeTokenCounter-arm64-apple-macosx-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter-entitlement.plist"]
+    outputs: ["<ClaudeTokenCounter-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/ClaudeTokenCounter"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter-entitlement.plist","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter"]
+
+  "C.ClaudeTokenCounter-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/App.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/ContentView.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/RateLimitClient.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/UsageMonitor.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/sources"]
+    outputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/App.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/ContentView.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/RateLimitClient.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/UsageMonitor.swift.o","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/Modules/ClaudeTokenCounter.swiftmodule"]
+    description: "Compiling Swift Module 'ClaudeTokenCounter' (4 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","ClaudeTokenCounter","-emit-dependencies","-emit-module","-emit-module-path","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/Modules/ClaudeTokenCounter.swiftmodule","-output-file-map","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/output-file-map.json","-incremental","-c","@/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ClaudeTokenCounter.build/sources","-I","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx26.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j8","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/kanrat/Desktop/ClaudeTokenCounter/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","ClaudeTokenCounter_main","-swift-version","6","-parse-as-library","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","claudetokencounter"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/kanrat/Desktop/ClaudeTokenCounter/Sources/ClaudeTokenCounter/","/Users/kanrat/Desktop/ClaudeTokenCounter/Package.swift","/Users/kanrat/Desktop/ClaudeTokenCounter/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+
